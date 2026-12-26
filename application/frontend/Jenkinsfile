@@ -14,27 +14,27 @@ pipeline {
     parameters {
         string(
             name: 'S3_BUCKET',
-            defaultValue: 'cdec-alpha-terraform-state-pb0608-dev-frontend', 
+            defaultValue: 'cdec-alpha-terraform-state-pb06080-dev-frontend', 
             description: 'S3 bucket name for the frontend (e.g. cdec-frontend-dev-frontend)'
         )
         string(
             name: 'CLOUDFRONT_DISTRIBUTION_ID',
-            defaultValue: 'E2FMWBU4S9OD8J',
+            defaultValue: 'EVMYMHTS21O84',
             description: 'CloudFront distribution ID (e.g. E1234567890ABC)'
         )
         string(
             name: 'VITE_AUTH_API',
-            defaultValue: 'https://api.duffer.sbs/api/auth',
+            defaultValue: 'https://api.cloudblitz.cloud/api/auth',
             description: 'Auth API URL baked into the build'
         )
         string(
             name: 'VITE_COURSE_API',
-            defaultValue: 'https://api.duffer.sbs/api/courses',
+            defaultValue: 'https://api.cloudblitz.cloud/api/courses',
             description: 'Course API URL baked into the build'
         )
         string(
             name: 'VITE_ENROLL_API',
-            defaultValue: 'https://api.duffer.sbs/api/enroll',
+            defaultValue: 'https://api.cloudblitz.cloud/api/enroll',
             description: 'Enrollment API URL baked into the build'
         )
     }
@@ -48,7 +48,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/Sourabhf4/cdec-alpha-app.git', branch: 'main'
+                git url: 'https://github.com/sanikaparge/cdec-alpha-app.git', branch: 'main'
             }
         }
 
