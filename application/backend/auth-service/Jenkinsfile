@@ -21,7 +21,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git url: 'https://github.com/Sourabhf4/cdec-alpha-app.git', branch: 'main'
+                git url: 'https://github.com/sanikaparge/cdec-alpha-app.git', branch: 'main'
             }
         }
 
@@ -32,7 +32,7 @@ pipeline {
             steps {
                 dir('application/backend/auth-service') {
                     sh '''
-                        docker build -t 205080701526.dkr.ecr.us-east-1.amazonaws.com/alpha/auth:latest .
+                        docker build -t 641240771557.dkr.ecr.us-east-1.amazonaws.com/alpha/auth:latest .
                                 
                     '''
                 }
@@ -52,9 +52,9 @@ pipeline {
                 ]]) {
                     sh '''
                         export AWS_DEFAULT_REGION=us-east-1
-                        aws ecr get-login-password --region us-east-1 | \
-                            docker login --username AWS --password-stdin 205080701526.dkr.ecr.us-east-1.amazonaws.com
-                        docker push 205080701526.dkr.ecr.us-east-1.amazonaws.com/alpha/auth:latest
+                        aws ecr get-login-password --region us-east-1 | 
+                        docker login --username AWS --password-stdin 641240771557.dkr.ecr.us-east-1.amazonaws.com
+                        docker push 641240771557.dkr.ecr.us-east-1.amazonaws.com/alpha/auth:latest
                     '''
                 }
             }
