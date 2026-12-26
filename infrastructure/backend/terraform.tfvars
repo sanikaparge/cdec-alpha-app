@@ -34,6 +34,6 @@ additional_tags = {
 
 # ALB Ingress — AWS Load Balancer Controller + API ingress
 enable_alb_ingress  = true
-ingress_host        = "api.duffer.sbs"
-acm_certificate_arn = "arn:aws:acm:us-east-1:205080701526:certificate/badadad9-2eae-4f83-82dc-ffc9fb0cf15b"
+ingress_host        = "api.cloudblitz.cloud"
+acm_certificate_arn = "arn:aws:acm:us-east-1:641240771557:certificate/92be854c-99ff-4acd-a9dc-2b2c156e1018"
 alb_name            = "cdec-alpha-alb"
