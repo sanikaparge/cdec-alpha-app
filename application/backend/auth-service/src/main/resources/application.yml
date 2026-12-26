@@ -6,7 +6,7 @@ spring:
     name: auth-service
   data:
     mongodb:
-      uri: ${MONGO_URI:mongodb+srv://alpha-db:alpha13@alpha-db.acj6dri.mongodb.net/cb_auth?retryWrites=true&w=majority&appName=cdec-dev}
+      uri: ${MONGO_URI:mongodb+srv://alpha:alpha13@alpha-db.acj6dri.mongodb.net/cb_auth?retryWrites=true&w=majority&appName=cdec-dev}
                        
   security:
     user:
